@@ -1,8 +1,8 @@
 # makefun-boost-0101-baru
 
-![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)
-![Boost X](https://img.shields.io/badge/Boost-X-black)
-![live](https://img.shields.io/badge/status-live-green)
+[![make.fun · boost-x-daily-20270101-2000](https://make.fun/badge/boost-x-daily-20270101-2000.svg)](https://make.fun/bounty/boost-x-daily-20270101-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20270101-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20270101-2000/asmil-yul/makefun-boost-0101-baru/rank.svg)](https://make.fun/bounty/boost-x-daily-20270101-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20270101-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20270101-2000/asmil-yul/makefun-boost-0101-baru/reward.svg)](https://make.fun/bounty/boost-x-daily-20270101-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20270101-2000)
 
 Entry for the make.fun Boost X bounty `boost-x-daily-20270101-2000`
 ($100 shared by the top 50, closes 3 Jan 2027 03.00 WIB).
